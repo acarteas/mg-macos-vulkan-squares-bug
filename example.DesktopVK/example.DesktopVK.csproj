@@ -14,19 +14,19 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="MonoGame.Framework.Content.Pipeline" Version="3.8.5-preview.4" />
-    <PackageReference Include="MonoGame.Framework.Native" Version="3.8.5-preview.4" />
+    <!-- <PackageReference Include="MonoGame.Framework.Native" Version="3.8.5-preview.4" />
     <PackageReference Include="MonoGame.Runtime.Windows.Vulkan" Version="3.8.5-preview.4" />
     <PackageReference Include="MonoGame.Runtime.Linux.Vulkan" Version="3.8.5-preview.4" />
-    <PackageReference Include="MonoGame.Runtime.Mac.Vulkan" Version="3.8.5-preview.4" />
+    <PackageReference Include="MonoGame.Runtime.Mac.Vulkan" Version="3.8.5-preview.4" /> -->
 
-    <!-- <ProjectReference
+    <ProjectReference
     Include="..\..\MonoGame\src\NuGetPackages\MonoGame.Framework\MonoGame.Framework.csproj" />
     <ProjectReference
     Include="..\..\MonoGame\src\NuGetPackages\MonoGame.Runtime.Linux.Vulkan\MonoGame.Runtime.Linux.Vulkan.csproj"
     />
     <ProjectReference
     Include="..\..\MonoGame\src\NuGetPackages\MonoGame.Runtime.Linux.Vulkan\MonoGame.Runtime.MacOS.Vulkan.csproj"
-    /> -->
+    />
   </ItemGroup>
   <Import Project="..\example.Content\BuildContent.targets" />
 </Project>

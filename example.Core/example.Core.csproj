@@ -4,11 +4,8 @@
     <Platforms>AnyCPU</Platforms>
   </PropertyGroup>
   <ItemGroup>
-  <!-- <ProjectReference Include="..\..\MonoGame\src\NuGetPackages\MonoGame.Framework\MonoGame.Framework.csproj" /> -->
-    <PackageReference Include="MonoGame.Framework.Native" Version="3.8.5-preview.4">
-      <PrivateAssets>All</PrivateAssets>
-    </PackageReference>
-    <!-- <PackageReference Include="MonoGame.Framework.Native" Version="3.8.5.1-develop">
+  <ProjectReference Include="..\..\MonoGame\src\NuGetPackages\MonoGame.Framework\MonoGame.Framework.csproj" />
+    <!-- <PackageReference Include="MonoGame.Framework.Native" Version="3.8.5-preview.4">
       <PrivateAssets>All</PrivateAssets>
     </PackageReference> -->
   </ItemGroup>
